@@ -4,6 +4,39 @@
   "branch": "main",
   "themes": [
     {
+      "id": "green-lofi",
+      "version": "1.0.0",
+      "name": "Green Lo-fi",
+      "author": "Baneronetwo",
+      "description": "A forest-inspired, pleasant, and simple CSS theme with a green and attractive style",
+      "tags": [
+        "green",
+        "lo-fi",
+        "forest"
+      ],
+      "ui": "keystone",
+      "formatVersion": 1,
+      "bytes": 1769437,
+      "sha256": "d7573bfaee4174eab67b089d60c4ab4b68c7e47ea564c1c8e09d0e0f1851917c",
+      "mediaTypes": [
+        "image"
+      ],
+      "hasCustomCss": true,
+      "assetCount": 1,
+      "packagePath": "themes/green-lofi@1.0.0/theme.xtheme",
+      "previewPath": "themes/green-lofi@1.0.0/preview.png",
+      "previewPaths": [
+        "themes/green-lofi@1.0.0/preview.png",
+        "themes/green-lofi@1.0.0/preview-2.png"
+      ],
+      "packageUrl": "https://raw.githubusercontent.com/Voxelum/theme-xmcl/main/themes/green-lofi@1.0.0/theme.xtheme",
+      "previewUrl": "https://raw.githubusercontent.com/Voxelum/theme-xmcl/main/themes/green-lofi@1.0.0/preview.png",
+      "previewUrls": [
+        "https://raw.githubusercontent.com/Voxelum/theme-xmcl/main/themes/green-lofi@1.0.0/preview.png",
+        "https://raw.githubusercontent.com/Voxelum/theme-xmcl/main/themes/green-lofi@1.0.0/preview-2.png"
+      ]
+    },
+    {
       "id": "vicy-city",
       "version": "1.0.0",
       "name": "Vice City",
